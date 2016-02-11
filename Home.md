@@ -12,7 +12,7 @@ public class TestOrchestrator {
 
     public static void main(String[] args) {
 
-        LocalOrchestrator.Builder lb = new LocalOrchestrator.Builder("config.yaml",
+        LocalOrchestrator.Builder lb = new LocalOrchestrator.Builder("services.yaml",
                                                                      "/tmp/input.ev");
         // set all optional parameters and build
         LocalOrchestrator lo = lb.withOutputFile("/tmp/output.ev")
