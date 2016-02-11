@@ -8,9 +8,7 @@ import org.jlab.clas.std.orchestrators.CloudOrchestrator;
 import org.jlab.clas.std.orchestrators.LocalOrchestrator;
 import org.jlab.clas.std.orchestrators.errors.OrchestratorError;
 
-public final class TestOrchestrator {
-
-    private TestOrchestrator() { }
+public class TestOrchestrator {
 
     public static void main(String[] args) {
 
@@ -29,7 +27,8 @@ public final class TestOrchestrator {
 
 
         List<String> files = Arrays.asList("one.ev", "two.ev");
-        CloudOrchestrator.Builder cb = new CloudOrchestrator.Builder("services.yaml", files);
+        CloudOrchestrator.Builder cb = new CloudOrchestrator.Builder("services.yaml",
+                                                                     files);
         // set all optional parameters and build
         CloudOrchestrator co = cb.setFrontEnd("10.2.9.1")
                                  .useFrontEnd()
